@@ -123,7 +123,7 @@ Additional evaluation metrics were calculated, with **F1-score** being considere
 
 ## Training Performance
 
-![Training and Validation Accuracy](Images/Accuracy Progression During Training and Validation.png)
+![Training and Validation Accuracy](Images/accuracy_progression_training_validation.png)
 
 ---
 
